@@ -1,3 +1,2 @@
-Welcome to the PersonalSponsorshipApp wiki!
+This is our wiki for documentation.
 
-Please add and update this with your documentation!
