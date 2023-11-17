@@ -23,7 +23,7 @@ The modal.js is where we will create operations that we want to happen between o
 The database.js is where we have our connection to the database and where we store all our query functions.
 
 ## Package.json
-This holds the project's metadata and handles dependency management.
+This holds the project's metadata and handles dependency management. Under "dependencies" is where you can see what we are using for our app. Under "devDependencies" are tools that we are using only for development but not production.
 
 ## /node_modules
 This directory is created when we use the "npm i" command to store all our dependencies. It is where the dependencies' code is stored.
