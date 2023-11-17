@@ -3,7 +3,7 @@ This section will talk about the higher-level details of our backend. It will ex
 # What it does
 The /server directory holds the backend of our web app. It uses node.js and several other dependencies that can be seen in the package.json. In /server, we have our API endpoints/routes, logic for handling requests, and our model for connecting to our PostgreSQL database. 
 
-# Organization
+# Organization and Info
 ## /src
 In keeping with the Single Responsibility Principle(SRP) we have organized our src files to manage separate aspects of the backend.
 
