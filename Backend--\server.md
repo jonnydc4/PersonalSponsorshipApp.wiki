@@ -10,17 +10,17 @@ In keeping with the Single Responsibility Principle(SRP) we have organized our s
 ### server.js
 The server.js is what we use to run the backend. The are two key features 1. Uses routes.js for our API endpoints and 2. Uses the build directory for our static frontend build. Currently, everything should be hosted on http://localhost:3000/ when running the app.
 
-### routes.js
-The routes.js is where we store our backend routes. Routes.js should not handle requests itself but should use functions in our userController.js or other controller files. In the future, we may want to make multiple route files to split up and address specific concerns/areas of our app.
+### /routes
+The routes dir is where we store our backend routes. Routes.js should not handle requests itself but should use functions in our userController.js or other controller files. In the future, we may want to make multiple route files to split up and address specific concerns/areas of our app.
 
-### controller.js
-The controller.js is where we store the logic that handles the requests received by the routes in routes.js. Functions written here can be specific or reusable. Aim to write reusable and modular functions here. Although each request handler function will be specific, they will often use similar processes that can be made into reusable helper functions.
+### /controller
+The controller dir is where we store the logic that handles the requests received by the routes in routes.js. Functions written here can be specific or reusable. Aim to write reusable and modular functions here. Although each request handler function will be specific, they will often use similar processes that can be made into reusable helper functions.
 
-### modal.js
-The modal.js is where we will create operations that we want to happen between our controller and querying the database. We will most likely want to explore this more. For now, it is just a middleman between the controller.js and database.js.
+### /modal
+The modal dir is where we will create operations that we want to happen between our controller and querying the database. We will most likely want to explore this more. For now, it is just a middleman between the controller.js and database.js.
 
-### database.js
-The database.js is where we have our connection to the database and where we store all our query functions.
+### /database
+The database dir is where we have our connection to the database and where we store all our query functions.
 
 ## Package.json
 This holds the project's metadata and handles dependency management. Under "dependencies" is where you can see what we are using for our app. Under "devDependencies" are tools that we are using only for development but not production.
