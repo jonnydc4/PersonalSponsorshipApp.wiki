@@ -22,6 +22,9 @@ The modal dir is where we will create operations that we want to happen between 
 ### /database
 The database dir is where we have our connection to the database and where we store all our query functions.
 
+### /util
+This is where we store our most reusable code so that all files can reference it for their operations.
+
 ## Package.json
 This holds the project's metadata and handles dependency management. Under "dependencies" is where you can see what we are using for our app. Under "devDependencies" are tools that we are using only for development but not production.
 
