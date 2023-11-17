@@ -31,4 +31,7 @@ This directory is created when we use the "npm i" command to store all our depen
 ## /build
 This directory is created when the client makes its build. This is the static frontend that server.js is using.
 
+## Organization Disclaimer
+All of this is subject to change so we want to be as flexible as possible. It is possible that later we will want to separate route, controller, and model files into multiple files (ex. loginController.js, influencerSearchController.js, etc.).
+
 # How to Add
