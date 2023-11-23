@@ -31,7 +31,7 @@ Creates a connection to the database and performs a query.
 
 #### Parameters
 - `text` (`string`): The SQL query string to be executed. This should be a valid SQL command.
-- `params` (Array, optional): An array of parameters to be passed with the SQL query. These parameters are used for parameterized queries to prevent SQL injection. This parameter is optional; if not provided, the query will be executed without parameters.
+- `params` (`Array`, `optional`): An array of parameters to be passed with the SQL query. These parameters are used for parameterized queries to prevent SQL injection. This parameter is optional; if not provided, the query will be executed without parameters.
 
 #### Returns
 - `Object`: Returns the result of the SQL query execution. The structure of this object will depend on the query and the structure of the data in the database. Typically, it contains a rows property that holds the result set in an array format.
