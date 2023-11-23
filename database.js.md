@@ -23,7 +23,7 @@ The sections are:
 4. If something needs changing, please mention the issue in a team meeting and in the meantime add a new helper function to solve your problem.
 
 # Function Documentation
-## Helper
+## Helper Functions
 ### Function Name: `query`
 
 #### Description
@@ -40,7 +40,20 @@ Creates a connection to the database and performs a query.
 - `Error`: This function will throw an error if there's an issue connecting to the database, executing the query, or releasing the connection back to the pool. The error will contain details about what went wrong.
 
 #### Examples
-Provide at least one example of how to call the function and use its return value. This can be very helpful in showing practical use cases.
+1. Without any params
+```
+const getJobTable = async () => {
+    const queryText = 'SELECT * FROM jobs';
+    return await query(queryText, [])
+}
+```
+2. With Params
+```
+const getJobsByCompanyId = async (companyId) => {
+    const queryText = 'SELECT * FROM jobs WHERE company_id = $1'
+    return await query(queryText, [companyId]);
+}
+```
 
 ## User
 
