@@ -24,7 +24,23 @@ The sections are:
 
 # Function Documentation
 ## Helper
-### query()
+### Function Name: `query`
+
+#### Description
+Creates a connection to the database and performs a query.
+
+#### Parameters
+- `text` (`string`): The SQL query string to be executed. This should be a valid SQL command.
+- `params` (Array, optional): An array of parameters to be passed with the SQL query. These parameters are used for parameterized queries to prevent SQL injection. This parameter is optional; if not provided, the query will be executed without parameters.
+
+#### Returns
+- `Object`: Returns the result of the SQL query execution. The structure of this object will depend on the query and the structure of the data in the database. Typically, it contains a rows property that holds the result set in an array format.
+
+#### Raises
+- `Error`: This function will throw an error if there's an issue connecting to the database, executing the query, or releasing the connection back to the pool. The error will contain details about what went wrong.
+
+#### Examples
+Provide at least one example of how to call the function and use its return value. This can be very helpful in showing practical use cases.
 
 ## User
 
