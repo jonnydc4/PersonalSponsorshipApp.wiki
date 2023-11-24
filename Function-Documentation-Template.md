@@ -22,7 +22,7 @@ A brief description of what the function does. This should be a clear, concise s
 Provide at least one example of how to call the function and use its return value. This can be very helpful in showing practical use cases.
 ```
 
-## Example Display
+## Display Example
 
 ### Function Name: `function_name`
 
