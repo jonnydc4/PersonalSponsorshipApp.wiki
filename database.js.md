@@ -41,14 +41,14 @@ Creates a connection to the database and performs a query.
 
 #### Examples
 1. Without any params
-```
+```javascript
 const getJobTable = async () => {
     const queryText = 'SELECT * FROM jobs';
     return await query(queryText, [])
 }
 ```
 2. With Params
-```
+```javascript
 const getJobsByCompanyId = async (companyId) => {
     const queryText = 'SELECT * FROM jobs WHERE company_id = $1'
     return await query(queryText, [companyId]);
@@ -101,6 +101,73 @@ Updating a user's password:
 ```
 
 ## Job
+
+### Function Name: `createNewJob`
+
+#### Description
+The `createNewJob` function is designed to insert a new job listing into a PostgreSQL database. It takes details about the job, including company ID, title, description, and location, and adds a new record to the `jobs` table. The function operates asynchronously, ensuring that database interactions do not block other operations.
+
+#### Parameters
+- `company_id` (`String` or `Number`): The unique identifier of the company posting the job. This should correspond to a valid company in a related company table.
+- `title` (`String`): The title of the job being created. This should succinctly describe the role.
+- `description` (`String`): A detailed description of the job, including responsibilities, qualifications, and other relevant information.
+- `location` (`String`): The geographical location or office where the job is based.
+
+#### Returns
+- This function does not return a value. It performs the insert operation into the database and completes without returning data.
+
+#### Raises
+- The function relies on the `query` function for database interaction. Errors might be thrown if there are issues with the database connection, query execution, or if provided data violates database constraints (e.g., data type mismatches, missing required fields).
+
+#### Examples
+Creating a new job listing:
+
+```javascript
+
+```
+
+### Function Name: `getJobTable`
+
+#### Description
+The `getJobTable` function retrieves all records from the `jobs` table in a PostgreSQL database. It executes an asynchronous query to select all columns of every row in the `jobs` table. The function is particularly useful for applications needing to display or process a list of all available job listings stored in the database.
+
+#### Parameters
+- This function does not take any parameters.
+
+#### Returns
+- `Array`: Returns an array of objects, where each object represents a row in the `jobs` table. Each object contains the details of a job, such as job ID, company ID, title, description, and location.
+
+#### Raises
+- The function depends on the `query` function for executing the SQL command. It may throw errors related to database connectivity or query execution. Common errors include connection failures or syntax errors in the SQL command.
+
+#### Examples
+Retrieving the entire jobs table:
+
+```javascript
+
+```
+
+### Function Name: `getJobsByCompanyId`
+
+#### Description
+The `getJobsByCompanyId` function asynchronously fetches all job listings associated with a specific company from the `jobs` table in a PostgreSQL database. It queries the database for all jobs where the `company_id` matches the provided ID. This function is useful for filtering job listings to display only those related to a particular company.
+
+#### Parameters
+- `companyId` (`String` or `Number`): The unique identifier of the company whose job listings are to be retrieved. This ID should correspond to the `company_id` field in the `jobs` table.
+
+#### Returns
+- `Object`: Returns an object containing the result of the query. Typically, this object includes a `rows` property, which is an array of job records where each record is an object representing a job listing associated with the given `companyId`.
+
+#### Raises
+- Relies on the `query` function for database interaction and may throw errors if there are issues with the database connection or query execution. Common errors could arise from invalid `companyId` values or connection issues.
+
+#### Examples
+Fetching job listings for a specific company:
+
+```javascript
+
+```
+
 
 ## Job Map
 
