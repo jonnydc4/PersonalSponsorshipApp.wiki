@@ -19,6 +19,6 @@ The sections are:
 ## How to Add
 1. Make sure to follow the organizational pattern above.
 2. Follow the general internal pattern of the other functions.
-3. Use the helper function 'query' in your new function to perform the actual query. (Unless absolutely necessary.)
+3. Use the helper function 'query' in your new function to perform the actual query.
 4. If something needs changing, please mention the issue in a team meeting and in the meantime add a new helper function to solve your problem.
 
