@@ -1,7 +1,7 @@
 # Explaination
 Use this template when creating function documentation in markdown.
 
-## Template Display
+## Example Display
 
 ### Function Name: `function_name`
 
@@ -21,8 +21,10 @@ A brief description of what the function does. This should be a clear, concise s
 #### Examples
 Provide at least one example of how to call the function and use its return value. This can be very helpful in showing practical use cases.
 
-## Template
+## Markdown Template
 ```markdown
+### Function Name: `function_name`
+
 #### Description
 A brief description of what the function does. This should be a clear, concise summary of the function's purpose.
 
