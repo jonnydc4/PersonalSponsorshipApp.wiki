@@ -55,6 +55,8 @@ const getJobsByCompanyId = async (companyId) => {
 }
 ```
 
+## User
+
 ### Function Name: `findUserByEmail`
 
 #### Description
@@ -73,20 +75,30 @@ The `findUserByEmail` function asynchronously searches for a user in a PostgreSQ
 Using the `findUserByEmail` function to find a user by email:
 
 ```javascript
-findUserByEmail('example@email.com')
-  .then(user => {
-    if (user) {
-      console.log('User found:', user);
-    } else {
-      console.log('No user found with this email.');
-    }
-  })
-  .catch(error => {
-    console.error('Error in finding user', error);
-  });
+
 ```
 
-## User
+### Function Name: `updateUserPassword`
+
+#### Description
+The `updateUserPassword` function is designed to update the password of an existing user in a PostgreSQL database, identified by their email address. It performs this operation asynchronously, using a pre-defined SQL update query. The function assumes that a user matching the provided email exists in the `users` table.
+
+#### Parameters
+- `email` (`String`): The email address of the user whose password needs to be updated. This should correspond to an existing user in the database.
+- `newPassword` (`String`): The new password that will replace the user's current password. This should adhere to any password policies or security standards in place.
+
+#### Returns
+- This function does not explicitly return a value. It performs the update operation and completes without returning any data.
+
+#### Raises
+- The function itself does not include explicit error handling. However, errors may be thrown by the underlying `query` function used for database interaction, particularly if there are issues with the database connection, query execution, or if the email does not match any user in the database.
+
+#### Examples
+Updating a user's password:
+
+```javascript
+
+```
 
 ## Job
 
