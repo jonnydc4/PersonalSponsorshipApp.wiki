@@ -36,5 +36,3 @@ This directory is created when the client makes its build. This is the static fr
 
 ## Disclaimer
 All of this is subject to change so we want to be as flexible as possible. It is possible that later we will want to separate route, controller, and model files into multiple files (ex. loginController.js, influencerSearchController.js, etc.).
-
-# How to Add
