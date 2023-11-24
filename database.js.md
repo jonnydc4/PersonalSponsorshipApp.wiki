@@ -55,6 +55,37 @@ const getJobsByCompanyId = async (companyId) => {
 }
 ```
 
+### Function Name: `findUserByEmail`
+
+#### Description
+The `findUserByEmail` function asynchronously searches for a user in a PostgreSQL database by their email address. It utilizes a pre-defined query to retrieve the user's information from the `users` table. If a user with the specified email exists, their data is returned; otherwise, `undefined` is returned, indicating no matching user was found.
+
+#### Parameters
+- `email` (`String`): The email address of the user to search for. This should be a valid email address corresponding to a user in the `users` table.
+
+#### Returns
+- `Object` or `undefined`: If a user with the provided email address exists, an object containing the user's data is returned. If no user is found, the function returns `undefined`.
+
+#### Raises
+- There are no specific exceptions raised by this function itself, but it relies on the `query` function, which may throw an error if there's an issue with the database connection or query execution.
+
+#### Examples
+Using the `findUserByEmail` function to find a user by email:
+
+```javascript
+findUserByEmail('example@email.com')
+  .then(user => {
+    if (user) {
+      console.log('User found:', user);
+    } else {
+      console.log('No user found with this email.');
+    }
+  })
+  .catch(error => {
+    console.error('Error in finding user', error);
+  });
+
+
 ## User
 
 ## Job
