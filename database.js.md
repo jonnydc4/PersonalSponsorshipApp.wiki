@@ -84,7 +84,7 @@ findUserByEmail('example@email.com')
   .catch(error => {
     console.error('Error in finding user', error);
   });
-
+```
 
 ## User
 
