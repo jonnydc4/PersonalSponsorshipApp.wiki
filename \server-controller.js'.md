@@ -19,4 +19,5 @@ So far we have:
 ## How to Add
 1. Make sure to follow the organizational pattern above.
 2. Follow the general internal pattern of the other functions.
-3. If something serious needs changing, please mention the issue in a team meeting and in the meantime add a new helper function to solve your problem.
+3. When appropriate, add a new controller file for new features.
+4. If something serious needs changing, please mention the issue in a team meeting and in the meantime add a new helper function to solve your problem.
